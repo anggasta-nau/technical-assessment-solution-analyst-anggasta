@@ -1,0 +1,1135 @@
+<mxfile host="Electron" pages="7">
+  <diagram name="3a. SD-1 Registrasi" id="DHZ9Rk3jL-tBKMhi97h7">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="hNrxHIRzDEclLdHg5Wix-0" />
+        <mxCell id="hNrxHIRzDEclLdHg5Wix-1" parent="hNrxHIRzDEclLdHg5Wix-0" />
+        <mxCell id="psr2ok8tqaG7ghQesY-7-0" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Mobile App" vertex="1">
+          <mxGeometry height="1730" width="160" x="230" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-1" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="User Service" vertex="1">
+          <mxGeometry height="1730" width="170" x="500" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-2" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="PostgreSQL / Object Storage" vertex="1">
+          <mxGeometry height="1730" width="200" x="780" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-3" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="Redis" vertex="1">
+          <mxGeometry height="1730" width="150" x="1080" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-4" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Verifikasi KYC (eksternal)" vertex="1">
+          <mxGeometry height="1730" width="190" x="1330" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-5" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="Notification Service" vertex="1">
+          <mxGeometry height="1730" width="180" x="1620" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-6" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="310" width="1640" x="210" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-7" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[key sudah ada (tap ganda / retry)]" vertex="1">
+          <mxGeometry height="24" width="680" x="290" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-8" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="680" as="sourcePoint" />
+            <mxPoint x="1850" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-9" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[nik_hash, email, atau phone sudah terdaftar]" vertex="1">
+          <mxGeometry height="24" width="680" x="220" y="683" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-10" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="760" as="sourcePoint" />
+            <mxPoint x="1850" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-11" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[data baru]" vertex="1">
+          <mxGeometry height="24" width="420" x="220" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-12" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1. POST /v1/registrations&lt;div&gt;data diri + Idempotency-Key + X-Device-Id&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="510" as="sourcePoint" />
+            <mxPoint x="585" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-13" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2. BEGIN; INSERT idempotency_keys (scope_id = device_id)&lt;div&gt;ON CONFLICT DO NOTHING&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="565" as="sourcePoint" />
+            <mxPoint x="880" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-14" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#1F6FEB;strokeWidth=2;fontStyle=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3a. kirim ulang respons pertama (user_id sama)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="650" as="sourcePoint" />
+            <mxPoint x="310" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-15" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3b. 409 DATA_ALREADY_REGISTERED (details: field)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="735" as="sourcePoint" />
+            <mxPoint x="310" y="735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-16" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3c. INSERT users (PENDING_VERIFICATION, nik_encrypted,&lt;div&gt;nik_hash, password_hash); simpan respons ke key; COMMIT&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="830" as="sourcePoint" />
+            <mxPoint x="880" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-17" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3d. 201 user_id + registration_token (30 menit)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="875" as="sourcePoint" />
+            <mxPoint x="310" y="875" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-18" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="290" width="1640" x="210" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-19" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[lolos]" vertex="1">
+          <mxGeometry height="24" width="380" x="290" y="1143" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-20" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="1260" as="sourcePoint" />
+            <mxPoint x="1850" y="1260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-21" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[ditolak (KTP tidak terbaca / wajah tidak cocok)]" vertex="1">
+          <mxGeometry height="24" width="680" x="220" y="1264" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-22" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="1345" as="sourcePoint" />
+            <mxPoint x="1850" y="1345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-23" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[layanan KYC tidak merespons]" vertex="1">
+          <mxGeometry height="24" width="540" x="220" y="1348" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-24" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="4. PUT /v1/registrations/{user_id}/documents/KTP&lt;div&gt;lalu .../documents/SELFIE (multipart)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="940" as="sourcePoint" />
+            <mxPoint x="585" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-25" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5. cek JPG/PNG maks 5 MB; simpan file ke Object Storage;&lt;br&gt;UPSERT kyc_documents (storage_key, mime_type, size_bytes, checksum)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1000" as="sourcePoint" />
+            <mxPoint x="880" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-26" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6. 200 document_id (413 / 415 jika file tidak valid)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1040" as="sourcePoint" />
+            <mxPoint x="310" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-27" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. POST /v1/registrations/{user_id}/kyc-verification">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="1075" as="sourcePoint" />
+            <mxPoint x="585" y="1075" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-28" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1115" as="sourcePoint" />
+            <mxPoint x="1425" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-29" connectable="0" parent="psr2ok8tqaG7ghQesY-7-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="8. kirim foto KTP + selfie (timeout 30 detik)" vertex="1">
+          <mxGeometry relative="1" x="-0.0476" y="2" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-30" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9a. UPDATE users SET kyc_verified_at = now()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1200" as="sourcePoint" />
+            <mxPoint x="880" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-31" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9b. 200 {kyc_verified: true}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1240" as="sourcePoint" />
+            <mxPoint x="310" y="1240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-32" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9c. 422 KYC_REJECTED + alasan -&amp;gt; user unggah ulang">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1320" as="sourcePoint" />
+            <mxPoint x="310" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-33" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9d. 503 KYC_UNAVAILABLE -&amp;gt; user coba lagi">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1405" as="sourcePoint" />
+            <mxPoint x="310" y="1405" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-34" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="275" width="1640" x="210" y="1750" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-35" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[kode salah / kedaluwarsa]" vertex="1">
+          <mxGeometry height="24" width="520" x="290" y="1753" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-36" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="1850" as="sourcePoint" />
+            <mxPoint x="1850" y="1850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-37" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[kode benar]" vertex="1">
+          <mxGeometry height="24" width="420" x="220" y="1853" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-38" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="10. POST /v1/registrations/{user_id}/otp {channel: SMS}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="1460" as="sourcePoint" />
+            <mxPoint x="585" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-39" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="11. simpan hash OTP 6 digit (TTL 5 menit),&lt;div&gt;penanda cooldown kirim ulang 60 detik&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1510" as="sourcePoint" />
+            <mxPoint x="1155" y="1510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-40" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1550" as="sourcePoint" />
+            <mxPoint x="1710" y="1550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-41" connectable="0" parent="psr2ok8tqaG7ghQesY-7-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="12. kirim OTP ke nomor HP (internal API)" vertex="1">
+          <mxGeometry relative="1" x="0.0311" y="-1" as="geometry">
+            <mxPoint x="4" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-42" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="13. kirim lewat SMS Gateway&lt;br&gt;(channel EMAIL: Email Provider)" vertex="1">
+          <mxGeometry height="50" width="250" x="1580" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-43" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="14. 202 {masked_destination, expires_in, resend_after}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1645" as="sourcePoint" />
+            <mxPoint x="310" y="1645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-44" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="15. POST /v1/registrations/{user_id}/otp/verify {channel, code}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="1685" as="sourcePoint" />
+            <mxPoint x="585" y="1685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-45" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="16. ambil hash OTP, bandingkan, catat jumlah salah">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1725" as="sourcePoint" />
+            <mxPoint x="1155" y="1725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-46" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="17a. 422 OTP_INVALID (sisa percobaan) / 410 OTP_EXPIRED&lt;div&gt;5x salah: OTP dihapus, wajib minta kode baru&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1825" as="sourcePoint" />
+            <mxPoint x="310" y="1825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-47" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="17b. hapus OTP">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1905" as="sourcePoint" />
+            <mxPoint x="1155" y="1905" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-48" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="18. UPDATE users SET phone_verified_at = now();&lt;div&gt;jika kyc + phone + email terisi: status = ACTIVE&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="1960" as="sourcePoint" />
+            <mxPoint x="880" y="1960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-49" edge="1" parent="hNrxHIRzDEclLdHg5Wix-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="19. 200 {verified: true, account_status}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="2000" as="sourcePoint" />
+            <mxPoint x="310" y="2000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-50" parent="hNrxHIRzDEclLdHg5Wix-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="Langkah 10-19 diulang untuk channel EMAIL. Setelah account_status ACTIVE, app membuka Login (SCR-06) dengan username terisi.&lt;br&gt;registration_token kedaluwarsa (401): user login, server membalas 403 REGISTRATION_INCOMPLETE + registration_token baru + next_step." vertex="1">
+          <mxGeometry height="50" width="1600" x="210" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="psr2ok8tqaG7ghQesY-7-51" parent="hNrxHIRzDEclLdHg5Wix-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px; text-align: left;&quot;&gt;3a. SD-1 Registrasi, upload dokumen, Verifikasi KYC, dan OTP&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="560" x="230" y="300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3b. SD-2 Login &amp; Biometric" id="RSW-7V7h9Mfsumf6UYsg">
+    <mxGraphModel dx="493" dy="-212" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KLFUtloAAOc29819BkaK-52" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="Keystore / Keychain" vertex="1">
+          <mxGeometry height="1660" width="170" x="1030" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-53" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Mobile App" vertex="1">
+          <mxGeometry height="1660" width="160" x="1300" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-54" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="Auth Service" vertex="1">
+          <mxGeometry height="1660" width="170" x="1570" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-55" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="1660" width="170" x="1850" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-56" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="Redis" vertex="1">
+          <mxGeometry height="1660" width="150" x="2130" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-57" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="425" width="1340" x="1020" y="1625" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-58" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[locked_until &amp;gt; now()]" vertex="1">
+          <mxGeometry height="24" width="520" x="1100" y="1628" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-59" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1710" as="sourcePoint" />
+            <mxPoint x="2360" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-60" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[user tidak ada / password salah (bcrypt)]" vertex="1">
+          <mxGeometry height="24" width="580" x="1030" y="1713" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-61" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1830" as="sourcePoint" />
+            <mxPoint x="2360" y="1830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-62" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[password benar, status belum ACTIVE]" vertex="1">
+          <mxGeometry height="24" width="580" x="1030" y="1833" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-63" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1915" as="sourcePoint" />
+            <mxPoint x="2360" y="1915" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-64" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[berhasil]" vertex="1">
+          <mxGeometry height="24" width="380" x="1030" y="1918" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-65" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="A. LOGIN PASSWORD (SCR-06)" vertex="1">
+          <mxGeometry height="30" width="1310" x="1020" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-66" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1. POST /v1/auth/login {username, password, device_id, platform}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="1560" as="sourcePoint" />
+            <mxPoint x="1655" y="1560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-67" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2. SELECT users WHERE email / phone = username">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="1600" as="sourcePoint" />
+            <mxPoint x="1935" y="1600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-68" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3a. 423 ACCOUNT_LOCKED {locked_until}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="1685" as="sourcePoint" />
+            <mxPoint x="1380" y="1685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-69" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3b. failed_login_count + 1; kegagalan ke-5: locked_until = now() + 15 menit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="1770" as="sourcePoint" />
+            <mxPoint x="1935" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-70" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3c. 401 INVALID_CREDENTIALS (sisa percobaan) / 423 pada ke-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="1810" as="sourcePoint" />
+            <mxPoint x="1380" y="1810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-71" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3d. 403 REGISTRATION_INCOMPLETE + registration_token + next_step">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="1890" as="sourcePoint" />
+            <mxPoint x="1380" y="1890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-72" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3e. failed_login_count = 0; UPSERT user_devices (user_id, device_id),&lt;br&gt;last_login_at; INSERT refresh_tokens (user_device_id, token_hash)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="1985" as="sourcePoint" />
+            <mxPoint x="1935" y="1985" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-73" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3f. 200 access_token (15 menit) + refresh_token + biometric_enabled">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2025" as="sourcePoint" />
+            <mxPoint x="1380" y="2025" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-74" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="B. AKTIVASI BIOMETRIC (SCR-07, setelah login password pertama di perangkat yang mendukung)" vertex="1">
+          <mxGeometry height="30" width="1310" x="1020" y="2065" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-75" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="4. buat key pair EC P-256, private key wajib biometric">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="2125" as="sourcePoint" />
+            <mxPoint x="1115" y="2125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-76" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5. public key">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1115" y="2160" as="sourcePoint" />
+            <mxPoint x="1380" y="2160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-77" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6. PUT /v1/devices/{device_id}/biometric {public_key}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="2200" as="sourcePoint" />
+            <mxPoint x="1655" y="2200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-78" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. UPDATE user_devices SET biometric_public_key, biometric_enabled_at">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2240" as="sourcePoint" />
+            <mxPoint x="1935" y="2240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-79" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="8. 200 {biometric_enabled: true}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2275" as="sourcePoint" />
+            <mxPoint x="1380" y="2275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-80" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="205" width="1340" x="1020" y="2650" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-81" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[nonce tidak ada / signature tidak valid]" vertex="1">
+          <mxGeometry height="24" width="620" x="1100" y="2653" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-82" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="2735" as="sourcePoint" />
+            <mxPoint x="2360" y="2735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-83" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[valid]" vertex="1">
+          <mxGeometry height="24" width="360" x="1030" y="2738" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-84" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="C. LOGIN BIOMETRIC (SCR-06, perangkat dengan biometric aktif)" vertex="1">
+          <mxGeometry height="30" width="1310" x="1020" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-85" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9. POST /v1/auth/biometric/challenge {device_id}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="2360" as="sourcePoint" />
+            <mxPoint x="1655" y="2360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-86" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="10. cek user_devices.biometric_public_key ada (tidak ada: 404)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2395" as="sourcePoint" />
+            <mxPoint x="1935" y="2395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-87" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2435" as="sourcePoint" />
+            <mxPoint x="2205" y="2435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-88" connectable="0" parent="KLFUtloAAOc29819BkaK-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="11. simpan nonce acak (TTL 60 detik)" vertex="1">
+          <mxGeometry relative="1" x="-0.0291" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-89" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="12. 200 {nonce}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2470" as="sourcePoint" />
+            <mxPoint x="1380" y="2470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-90" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="13. prompt biometric; tanda tangani nonce dengan private key">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="2510" as="sourcePoint" />
+            <mxPoint x="1115" y="2510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-91" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="14. signature">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1115" y="2550" as="sourcePoint" />
+            <mxPoint x="1380" y="2550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-92" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="15. POST /v1/auth/biometric/login {device_id, nonce, signature}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="2585" as="sourcePoint" />
+            <mxPoint x="1655" y="2585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-93" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="16. ambil dan hapus nonce (sekali pakai)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2625" as="sourcePoint" />
+            <mxPoint x="2205" y="2625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-94" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="17a. 401 BIOMETRIC_INVALID -&amp;gt; login password">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2710" as="sourcePoint" />
+            <mxPoint x="1380" y="2710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-95" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="17b. cek locked_until; UPDATE last_login_at; INSERT refresh_tokens">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2795" as="sourcePoint" />
+            <mxPoint x="1935" y="2795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-96" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="17c. 200 access_token + refresh_token">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2830" as="sourcePoint" />
+            <mxPoint x="1380" y="2830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-97" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="D. REFRESH TOKEN (access token kedaluwarsa, 401 TOKEN_EXPIRED)" vertex="1">
+          <mxGeometry height="30" width="1310" x="1020" y="2870" as="geometry" />
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-98" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="18. POST /v1/auth/refresh {refresh_token}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="2930" as="sourcePoint" />
+            <mxPoint x="1655" y="2930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-99" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="19. cari token_hash: valid -&amp;gt; revoked_at = now(), INSERT token baru, replaced_by;&lt;br&gt;token yang sudah dicabut dipakai lagi -&amp;gt; cabut semua token perangkat itu">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="2985" as="sourcePoint" />
+            <mxPoint x="1935" y="2985" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-100" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="20. 200 token baru / 401 TOKEN_REVOKED -&amp;gt; login ulang">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1655" y="3025" as="sourcePoint" />
+            <mxPoint x="1380" y="3025" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KLFUtloAAOc29819BkaK-101" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px; text-align: left;&quot;&gt;3b. SD-2 Login password, aktivasi biometric, login biometric, refresh token&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="660" x="1020" y="1360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3c. SD-3 Pengajuan + Idempotency" id="8oyJQ7ksCWkZuYBNNVWF">
+    <mxGraphModel dx="1836" dy="676" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="EX9xh5yoQskncmJPL1Ln-0" />
+        <mxCell id="EX9xh5yoQskncmJPL1Ln-1" parent="EX9xh5yoQskncmJPL1Ln-0" />
+        <mxCell id="EX9xh5yoQskncmJPL1Ln-51" parent="EX9xh5yoQskncmJPL1Ln-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px;&quot;&gt;3c. SD-3 Pengajuan pinjaman dengan Idempotency-Key&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="660" x="1020" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-0" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Mobile App" vertex="1">
+          <mxGeometry height="940" width="160" x="1040" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-1" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="Loan Service" vertex="1">
+          <mxGeometry height="940" width="170" x="1320" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-2" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="940" width="170" x="1610" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-3" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="565" width="830" x="1020" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-4" parent="EX9xh5yoQskncmJPL1Ln-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[K sudah ada: INSERT menunggu transaksi pertama selesai (row lock), lalu dibaca]" vertex="1">
+          <mxGeometry height="24" width="720" x="1100" y="1688" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-5" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1845" as="sourcePoint" />
+            <mxPoint x="1850" y="1845" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-6" parent="EX9xh5yoQskncmJPL1Ln-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[K baru]" vertex="1">
+          <mxGeometry height="24" width="320" x="1030" y="1848" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-7" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="1. Layar Konfirmasi dibuka:&lt;div&gt;buat Idempotency-Key K (UUID v4)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="240" x="1010" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-8" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2. POST /v1/loans&lt;div&gt;Idempotency-Key: K, {amount, tenor_months}&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="1600" as="sourcePoint" />
+            <mxPoint x="1405" y="1600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-9" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3. BEGIN; INSERT idempotency_keys (scope_id = user_id,&lt;div&gt;endpoint, idem_key = K, request_hash) ON CONFLICT DO NOTHING&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="1655" as="sourcePoint" />
+            <mxPoint x="1695" y="1655" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-10" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="4. SELECT request_hash, response_code, response_body">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="1745" as="sourcePoint" />
+            <mxPoint x="1695" y="1745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-11" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#1F6FEB;strokeWidth=2;fontStyle=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5a. hash sama -&amp;gt; kirim ulang respons pertama (loan_id sama)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="1785" as="sourcePoint" />
+            <mxPoint x="1120" y="1785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-12" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5b. hash beda -&amp;gt; 422 IDEMPOTENCY_KEY_REUSED">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="1820" as="sourcePoint" />
+            <mxPoint x="1120" y="1820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-13" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="6. validasi amount 1-12.000.000, tenor 1-12&lt;div&gt;(gagal: 422, respons disimpan ke K)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="250" x="1280" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-14" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. SELECT users WHERE id = user_id FOR UPDATE;&lt;br&gt;cek loans status SUBMITTED/IN_REVIEW/APPROVED/ACTIVE">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="1980" as="sourcePoint" />
+            <mxPoint x="1695" y="1980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-15" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7a. ada -&amp;gt; 409 ACTIVE_LOAN_EXISTS (respons disimpan ke K)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="2020" as="sourcePoint" />
+            <mxPoint x="1120" y="2020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-16" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="8. hitung bunga flat, total, cicilan;&lt;br&gt;buat loan_no" vertex="1">
+          <mxGeometry height="46" width="250" x="1280" y="2045" as="geometry" />
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-17" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9. INSERT loans (SUBMITTED, version 1),&lt;div&gt;INSERT loan_status_history (null -&amp;gt; SUBMITTED)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="2130" as="sourcePoint" />
+            <mxPoint x="1695" y="2130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-18" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="10. UPDATE idempotency_keys SET response_code, response_body,&lt;br&gt;resource_id = loan_id, expires_at = now() + 24 jam; COMMIT">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="2185" as="sourcePoint" />
+            <mxPoint x="1695" y="2185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-19" edge="1" parent="EX9xh5yoQskncmJPL1Ln-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="11. 201 {loan_id, loan_no, status: SUBMITTED, ...}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1405" y="2225" as="sourcePoint" />
+            <mxPoint x="1120" y="2225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBDOV6oKev4quUdH4Du5-20" parent="EX9xh5yoQskncmJPL1Ln-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="Error 5xx -&amp;gt; ROLLBACK termasuk baris key K -&amp;gt; retry dengan K diproses dari awal (tidak ada key menggantung).&lt;br&gt;App timeout -&amp;gt; kirim ulang otomatis dengan K yang sama. K baru hanya jika nominal/tenor diubah.&lt;br&gt;Dua key berbeda bersamaan (mis. dua perangkat): FOR UPDATE membuat yang kedua menunggu -&amp;gt; 409. Partial unique index loans(user_id) jadi pengaman terakhir." vertex="1">
+          <mxGeometry height="64" width="810" x="1020" y="2270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3d. SD-4 Keputusan &amp; Notifikasi" id="tiqUSULq6EmJCsuc7HiV">
+    <mxGraphModel dx="1084" dy="179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="YBjkj9Bn6n8RJrcrb-xd-0" />
+        <mxCell id="YBjkj9Bn6n8RJrcrb-xd-1" parent="YBjkj9Bn6n8RJrcrb-xd-0" />
+        <mxCell id="YBjkj9Bn6n8RJrcrb-xd-2" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px;&quot;&gt;3d. SD-4 Keputusan pengajuan dan notifikasi (diterima dan ditolak)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="660" x="1020" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Mobile App" vertex="1">
+          <mxGeometry height="980" width="160" x="1040" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-2" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="Loan Service" vertex="1">
+          <mxGeometry height="980" width="170" x="1300" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-3" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="980" width="170" x="1580" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-4" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Credit Scoring Engine" vertex="1">
+          <mxGeometry height="980" width="190" x="1860" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-5" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Message Broker" vertex="1">
+          <mxGeometry height="980" width="170" x="2150" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-6" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="Notification Service" vertex="1">
+          <mxGeometry height="980" width="180" x="2420" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-7" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Email Provider / SMS Gateway" vertex="1">
+          <mxGeometry height="980" width="200" x="2700" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-8" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="195" width="1920" x="1020" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-9" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[berhasil]" vertex="1">
+          <mxGeometry height="24" width="380" x="1100" y="2073" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-10" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="2160" as="sourcePoint" />
+            <mxPoint x="2940" y="2160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-11" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[gagal]" vertex="1">
+          <mxGeometry height="24" width="360" x="1030" y="2163" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-12" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1. worker: SELECT loans WHERE status = SUBMITTED&lt;div&gt;FOR UPDATE SKIP LOCKED&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1570" as="sourcePoint" />
+            <mxPoint x="1665" y="1570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-13" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2. UPDATE status = IN_REVIEW, version + 1;&lt;div&gt;INSERT loan_status_history&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1625" as="sourcePoint" />
+            <mxPoint x="1665" y="1625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-14" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1665" as="sourcePoint" />
+            <mxPoint x="1955" y="1665" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-15" connectable="0" parent="DntzT5jCIjrzT39wVffZ-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3. minta keputusan (data pinjaman + data user)" vertex="1">
+          <mxGeometry relative="1" x="0.0193" y="-2" as="geometry">
+            <mxPoint x="-3" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-16" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="4. APPROVED / REJECTED (+ alasan)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1955" y="1705" as="sourcePoint" />
+            <mxPoint x="1385" y="1705" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-17" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5. satu transaksi: UPDATE loans SET status, decided_at, rejection_reason,&lt;div&gt;version + 1 WHERE status = IN_REVIEW AND version = v;&lt;/div&gt;&lt;div&gt;INSERT loan_status_history; INSERT outbox_events (loan.approved / loan.rejected)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1775" as="sourcePoint" />
+            <mxPoint x="1665" y="1775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-18" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6. relay: SELECT outbox_events WHERE published_at IS NULL">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1815" as="sourcePoint" />
+            <mxPoint x="1665" y="1815" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-19" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1850" as="sourcePoint" />
+            <mxPoint x="2235" y="1850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-20" connectable="0" parent="DntzT5jCIjrzT39wVffZ-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. publish loan.approved / loan.rejected" vertex="1">
+          <mxGeometry relative="1" x="-0.0529" y="1" as="geometry">
+            <mxPoint y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-21" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="8. UPDATE outbox_events SET published_at = now()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="1890" as="sourcePoint" />
+            <mxPoint x="1665" y="1890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-22" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9. consume event (payload: loan_id, loan_no, user_id, email, phone, alasan)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2235" y="1925" as="sourcePoint" />
+            <mxPoint x="2510" y="1925" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-23" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="10. INSERT notifications (event_type, channel EMAIL dan SMS)&lt;div&gt;ON CONFLICT (loan_id, event_type, channel) DO NOTHING&lt;/div&gt;&lt;div&gt;-&amp;gt; event yang datang dua kali tidak mengirim ulang&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="250" x="2385" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-24" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="11. kirim email + SMS (isi sesuai diterima / ditolak)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2510" y="2040" as="sourcePoint" />
+            <mxPoint x="2800" y="2040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-25" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="12a. status SENT, provider_message_id, sent_at" vertex="1">
+          <mxGeometry height="30" width="250" x="2385" y="2115" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-26" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="12b. attempt_count + 1, last_error; retry backoff&lt;br&gt;(1, 2, 4, 8 menit); gagal ke-5: FAILED" vertex="1">
+          <mxGeometry height="46" width="250" x="2385" y="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-27" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="13. GET /v1/loans/{loan_id} (SCR-12 polling tiap 10 detik)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="2290" as="sourcePoint" />
+            <mxPoint x="1385" y="2290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-28" edge="1" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="14. 200 {status, rejection_reason}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1385" y="2330" as="sourcePoint" />
+            <mxPoint x="1120" y="2330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DntzT5jCIjrzT39wVffZ-29" parent="YBjkj9Bn6n8RJrcrb-xd-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="Credit Scoring timeout/error: status tetap IN_REVIEW; worker mengambil ulang pinjaman IN_REVIEW yang lebih dari 5 menit tidak berubah.&lt;br&gt;Relay mati setelah publish tetapi sebelum published_at diisi: event terkirim ulang, ditahan oleh unique index notifications." vertex="1">
+          <mxGeometry height="48" width="1890" x="1020" y="2355" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3e. SD-5 Pencairan &amp; Tagihan" id="Y2_ShvWB-A7SP11922JW">
+    <mxGraphModel dx="762" dy="-34" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="bYDgUgzQAuVMkJupph7f-0" />
+        <mxCell id="bYDgUgzQAuVMkJupph7f-1" parent="bYDgUgzQAuVMkJupph7f-0" />
+        <mxCell id="bYDgUgzQAuVMkJupph7f-2" parent="bYDgUgzQAuVMkJupph7f-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px;&quot;&gt;3e. SD-5 Konfirmasi pencairan, pembuatan tagihan, dan tampilan tagihan&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="660" x="1020" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-0" parent="bYDgUgzQAuVMkJupph7f-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Sistem Pencairan Dana (eksternal)" vertex="1">
+          <mxGeometry height="850" width="200" x="1030" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-1" parent="bYDgUgzQAuVMkJupph7f-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="Loan Service" vertex="1">
+          <mxGeometry height="850" width="170" x="1330" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-2" parent="bYDgUgzQAuVMkJupph7f-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#666666;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="850" width="170" x="1600" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-3" parent="bYDgUgzQAuVMkJupph7f-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=44;fontStyle=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Mobile App" vertex="1">
+          <mxGeometry height="850" width="160" x="1880" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-4" parent="bYDgUgzQAuVMkJupph7f-1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=70;height=26;boundedLbl=1;verticalAlign=middle;align=center;fillColor=none;strokeColor=#666666;fontStyle=1;fontSize=12;" value="alt" vertex="1">
+          <mxGeometry height="360" width="1090" x="1020" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-5" parent="bYDgUgzQAuVMkJupph7f-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[status ACTIVE dan disbursement_ref sama (panggilan ulang)]" vertex="1">
+          <mxGeometry height="24" width="680" x="1100" y="1593" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-6" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1675" as="sourcePoint" />
+            <mxPoint x="2110" y="1675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-7" parent="bYDgUgzQAuVMkJupph7f-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[status APPROVED]" vertex="1">
+          <mxGeometry height="24" width="420" x="1030" y="1678" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-8" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;endArrow=none;dashed=1;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1865" as="sourcePoint" />
+            <mxPoint x="2110" y="1865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-9" parent="bYDgUgzQAuVMkJupph7f-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="[status lain / disbursement_ref berbeda]" vertex="1">
+          <mxGeometry height="24" width="540" x="1030" y="1868" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-10" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1. POST /internal/v1/loans/{loan_id}/disbursements (mTLS)&lt;br&gt;{disbursement_ref, disbursed_at}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1130" y="1520" as="sourcePoint" />
+            <mxPoint x="1415" y="1520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-11" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="2. BEGIN; SELECT loans WHERE id = loan_id FOR UPDATE">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="1560" as="sourcePoint" />
+            <mxPoint x="1685" y="1560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-12" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#1F6FEB;strokeWidth=2;fontStyle=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3a. 200 tanpa perubahan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="1650" as="sourcePoint" />
+            <mxPoint x="1130" y="1650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-13" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3b. UPDATE loans SET status = ACTIVE, disbursement_ref, disbursed_at,&lt;br&gt;version + 1; INSERT loan_status_history (APPROVED -&amp;gt; ACTIVE)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="1745" as="sourcePoint" />
+            <mxPoint x="1685" y="1745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-14" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3c. INSERT installments 1..n (principal, interest, amount_due, UNPAID)&lt;br&gt;due_date ke-k = disbursed_at + k bulan; COMMIT">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="1800" as="sourcePoint" />
+            <mxPoint x="1685" y="1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-15" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3d. 200 {status: ACTIVE, installments_created}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="1840" as="sourcePoint" />
+            <mxPoint x="1130" y="1840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-16" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3e. 409 INVALID_STATE">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="1925" as="sourcePoint" />
+            <mxPoint x="1130" y="1925" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-17" parent="bYDgUgzQAuVMkJupph7f-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="4. Job harian 00.05 WIB: UPDATE installments SET status = OVERDUE&lt;br&gt;WHERE status = UNPAID AND due_date &amp;lt; current_date" vertex="1">
+          <mxGeometry height="48" width="510" x="1290" y="1965" as="geometry" />
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-18" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="5. GET /v1/loans/summary (SCR-08)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1960" y="2040" as="sourcePoint" />
+            <mxPoint x="1415" y="2040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-19" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="6. hitung outstanding = SUM(amount_due - paid_amount);&lt;br&gt;next_installment = UNPAID/OVERDUE nomor terkecil">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="2090" as="sourcePoint" />
+            <mxPoint x="1685" y="2090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-20" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="7. 200 {can_apply: false, active_loan: {...}}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="2130" as="sourcePoint" />
+            <mxPoint x="1960" y="2130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-21" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="8. GET /v1/loans/{loan_id}/installments (SCR-09)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1960" y="2170" as="sourcePoint" />
+            <mxPoint x="1415" y="2170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2E0-nXbZdUmKLdf46A5-22" edge="1" parent="bYDgUgzQAuVMkJupph7f-1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;fontSize=11;strokeColor=#333333;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="9. 200 daftar cicilan 1..n">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1415" y="2205" as="sourcePoint" />
+            <mxPoint x="1960" y="2205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3f. State Diagram" id="opPy13F9Gyo_qA5y-lPo">
+    <mxGraphModel dx="762" dy="-34" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="C3xDGOvEwTWxXg9mHzYW-0" />
+        <mxCell id="C3xDGOvEwTWxXg9mHzYW-1" parent="C3xDGOvEwTWxXg9mHzYW-0" />
+        <mxCell id="C3xDGOvEwTWxXg9mHzYW-2" parent="C3xDGOvEwTWxXg9mHzYW-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px;&quot;&gt;3f. State diagram status pinjaman (loans) dan cicilan (installments)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="660" x="1020" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-0" parent="C3xDGOvEwTWxXg9mHzYW-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;Status pinjaman (loans.status)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="420" x="1020" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-1" parent="C3xDGOvEwTWxXg9mHzYW-1" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="1040" y="1484" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-2" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-3" connectable="0" parent="-hAialqxLPGtz0IF8njY-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="POST /v1/loans" vertex="1">
+          <mxGeometry relative="1" x="-0.0417" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-4" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;" value="&lt;b&gt;SUBMITTED&lt;/b&gt;&lt;div&gt;Diajukan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="1170" y="1466" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-5" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-6" connectable="0" parent="-hAialqxLPGtz0IF8njY-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="worker keputusan" vertex="1">
+          <mxGeometry relative="1" x="-0.025" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-7" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;" value="&lt;b&gt;IN_REVIEW&lt;/b&gt;&lt;div&gt;Diproses&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="1460" y="1466" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-8" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-9" connectable="0" parent="-hAialqxLPGtz0IF8njY-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="scoring: diterima&lt;br&gt;(notif email + SMS)" vertex="1">
+          <mxGeometry relative="1" x="0.0167" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-10" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-12" value="scoring: ditolak&lt;div&gt;(notif email + SMS)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-11" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;" value="&lt;b&gt;APPROVED&lt;/b&gt;&lt;br&gt;Diterima" vertex="1">
+          <mxGeometry height="60" width="170" x="1750" y="1466" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-12" parent="C3xDGOvEwTWxXg9mHzYW-1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;REJECTED&lt;/b&gt;&lt;br&gt;Ditolak (final)" vertex="1">
+          <mxGeometry height="60" width="170" x="1460" y="1646" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-13" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-14" value="konfirmasi pencairan&lt;br&gt;(buat cicilan)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-14" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;" value="&lt;b&gt;ACTIVE&lt;/b&gt;&lt;div&gt;Dana cair, ada tagihan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="2040" y="1466" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-15" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-16" value="semua cicilan PAID&lt;br&gt;(sistem pembayaran,&lt;br&gt;di luar scope)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-16" parent="C3xDGOvEwTWxXg9mHzYW-1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;PAID_OFF&lt;/b&gt;&lt;br&gt;Lunas (final)" vertex="1">
+          <mxGeometry height="60" width="180" x="2040" y="1646" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-17" parent="C3xDGOvEwTWxXg9mHzYW-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="• Biru = belum lunas: SUBMITTED, IN_REVIEW, APPROVED, ACTIVE. User tidak bisa mengajukan lagi (409 ACTIVE_LOAN_EXISTS, partial unique index).&lt;br&gt;• Garis ganda = final: REJECTED, PAID_OFF. User boleh mengajukan lagi.&lt;br&gt;• Pembatalan oleh user tidak ada di user story." vertex="1">
+          <mxGeometry height="110" width="610" x="1020" y="1746" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-18" parent="C3xDGOvEwTWxXg9mHzYW-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;Status cicilan (installments.status)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="420" x="1020" y="1906" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-19" parent="C3xDGOvEwTWxXg9mHzYW-1" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="1040" y="1984" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-20" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-21" value="dibuat saat&lt;br&gt;ACTIVE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-21" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;UNPAID&lt;/b&gt;&lt;div&gt;Belum bayar&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="1170" y="1966" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-22" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-24" value="paid_amount = amount_due&lt;br&gt;(di luar scope)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-23" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-25" value="due_date terlewat&lt;br&gt;(job harian 00.05 WIB)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-24" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;PAID&lt;/b&gt;&lt;br&gt;Lunas" vertex="1">
+          <mxGeometry height="60" width="170" x="1750" y="1966" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-25" parent="C3xDGOvEwTWxXg9mHzYW-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=25;fillColor=#FFFFFF;strokeColor=#B85450;fontSize=12;" value="&lt;b&gt;OVERDUE&lt;/b&gt;&lt;br&gt;Terlambat" vertex="1">
+          <mxGeometry height="60" width="170" x="1460" y="2106" as="geometry" />
+        </mxCell>
+        <mxCell id="-hAialqxLPGtz0IF8njY-26" edge="1" parent="C3xDGOvEwTWxXg9mHzYW-1" source="-hAialqxLPGtz0IF8njY-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontSize=11;strokeColor=#666666;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-hAialqxLPGtz0IF8njY-24" value="paid_amount = amount_due&lt;div&gt;(di luar scope)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3g. Flowchart Validasi Pengajuan" id="niIbGzpCrBOkohT2n4Yq">
+    <mxGraphModel dx="1084" dy="179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="LqusEu5pzxJ3OYRsr8BI-0" />
+        <mxCell id="LqusEu5pzxJ3OYRsr8BI-1" parent="LqusEu5pzxJ3OYRsr8BI-0" />
+        <mxCell id="LqusEu5pzxJ3OYRsr8BI-2" parent="LqusEu5pzxJ3OYRsr8BI-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size: 18px;&quot;&gt;3g. Flowchart validasi POST /v1/loans&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="660" x="1020" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-12" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="s6ALNnBT6Lp_rcm20Mj6-0" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s6ALNnBT6Lp_rcm20Mj6-0" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;Request POST /v1/loans&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1080" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-10" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-0" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-11" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="0.0857" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-13" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-0" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-14" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.3269" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-0" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Header Idempotency-Key ada?" vertex="1">
+          <mxGeometry height="100" width="320" x="1080" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-17" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-18" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.0262" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-27" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-32" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.14" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-2" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;INSERT key berhasil?&lt;/div&gt;&lt;div&gt;(key belum pernah dipakai)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="1080" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-23" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-26" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.1143" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-28" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-33" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.26" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-3" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;Nominal bulat 1 s.d.&lt;/div&gt;&lt;div&gt;Rp12.000.000?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="1080" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-24" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-37" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.1429" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-29" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-36" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.32" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-4" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Tenor 1 s.d. 12 bulan?" vertex="1">
+          <mxGeometry height="100" width="320" x="1080" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-25" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-34" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.0514" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-30" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-35" connectable="0" parent="9QFSufPBeD6vGGrtiEyR-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.7046" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-5" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;Ada pinjaman SUBMITTED / IN_REVIEW /&lt;/div&gt;&lt;div&gt;APPROVED / ACTIVE? (FOR UPDATE)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="1080" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-6" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;Hitung bunga flat dan cicilan;&lt;/span&gt;&lt;div style=&quot;font-size: 12px;&quot;&gt;INSERT loans SUBMITTED + loan_status_history&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1080" y="2210" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-31" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="9QFSufPBeD6vGGrtiEyR-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-7" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;Simpan respons ke key; COMMIT&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1080" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-8" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-size: 12px; font-weight: 700;&quot;&gt;201 Created&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="1140" y="2390" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-9" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;400 IDEMPOTENCY_KEY_REQUIRED&lt;/span&gt;&lt;br style=&quot;font-size: 12px;&quot;&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;(tidak disimpan)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1470" y="1535" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-16" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;Bandingkan request_hash:&lt;/span&gt;&lt;div style=&quot;font-size: 12px;&quot;&gt;sama -&amp;gt; respons pertama, beda -&amp;gt; 422&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1470" y="1675" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-39" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;" target="9QFSufPBeD6vGGrtiEyR-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-19" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;422 AMOUNT_OUT_OF_RANGE&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1470" y="1815" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-38" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;" target="9QFSufPBeD6vGGrtiEyR-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-20" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;422 TENOR_OUT_OF_RANGE&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1470" y="1955" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-40" edge="1" parent="LqusEu5pzxJ3OYRsr8BI-1" source="9QFSufPBeD6vGGrtiEyR-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;" target="9QFSufPBeD6vGGrtiEyR-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-21" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;409 ACTIVE_LOAN_EXISTS&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="1470" y="2095" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-22" parent="LqusEu5pzxJ3OYRsr8BI-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;fontSize=13;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;Simpan respons error ke key; COMMIT&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="245" x="1880" y="1955" as="geometry" />
+        </mxCell>
+        <mxCell id="9QFSufPBeD6vGGrtiEyR-41" parent="LqusEu5pzxJ3OYRsr8BI-1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;spacingRight=8;fontSize=11;" value="Respons 422/409 dari validasi ikut disimpan ke key, sehingga retry dengan key sama menerima jawaban yang sama.&lt;br&gt;Error 5xx -&amp;gt; ROLLBACK seluruh transaksi termasuk key." vertex="1">
+          <mxGeometry height="58" width="600" x="1430" y="2220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
